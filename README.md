@@ -3,7 +3,7 @@
 **Candidate:** Vaibhav Jain — IIT (BHU) Varanasi  
 **Selected Track:** Challenge B — Sponsorship Growth (*Maximize Pre-Festival Sponsorship Cash Collected*)  
 **Chosen Tier-1 City:** Mumbai  
-**Live Product Link:** *(Paste your Vercel `.vercel.app` link here after deploying)*  
+**Live Product Link:** https://risa-sponsorship-growth-center-omega.vercel.app/  
 **GitHub Repository:** *(Paste your GitHub repo URL here)*  
 
 ---
